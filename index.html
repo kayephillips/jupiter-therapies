@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jupiter Therapies</title>
+
+<meta name="description" content="Jupiter Therapies is a private therapy practice in development in Melbourne, grounded in how the nervous system works.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<style>:root{--accent:#8FA3AE}
+/* Plan: warm paper lit by soft window light, camel bookends, no black anywhere, one accent per site from Jupiter's bands. Arch-framed planet details with hairline echoes; light couture serif with italic accents over a thin tracked sans. */
+:root{--cream:#F6F0E5;--sand:#ECDFCB;--dune:#C9A27A;--mist:#CBD5DA;--ink:#3A2D22;--soft:#74675A;--camel:#DEC9AB;--line:rgba(26,21,17,.14);
+--display:"Cormorant Garamond","Cormorant",Garamond,Georgia,serif;--body:"Jost","Avenir Next","Helvetica Neue",Arial,sans-serif;color-scheme:light}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font:300 16.5px/1.8 var(--body);-webkit-font-smoothing:antialiased;
+background:linear-gradient(116deg,transparent 46%,rgba(255,251,243,.75) 52%,transparent 57%,transparent 61%,rgba(255,251,243,.5) 64%,transparent 68%) top/100% 920px no-repeat,radial-gradient(1100px 720px at 80% -6%,#FFFAF1,transparent 62%) no-repeat,var(--cream)}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9;opacity:.07;mix-blend-mode:multiply;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .15 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
+img{max-width:100%;height:auto;display:block}a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(22px,5vw,60px)}
+h1,h2,h3{font-family:var(--display);font-weight:300;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.9rem,6.6vw,5.9rem);line-height:.98;letter-spacing:-.012em;margin-bottom:34px}
+h1 em,.strip em,.big em{font-style:italic;font-weight:300}h1 em{color:var(--accent);filter:brightness(.86)}
+h2{font-size:clamp(2.2rem,4.2vw,3.7rem);line-height:1.04;letter-spacing:-.008em;max-width:17ch;margin-bottom:clamp(36px,5vw,68px)}
+h3{font-size:1.75rem;line-height:1.15;font-weight:400}
+p{margin:0 0 1em;max-width:60ch}
+.eyebrow,.nav nav a,.btn,.link,.tag,.status,.fam small,.go,figcaption{font:400 .66rem/1.4 var(--body);letter-spacing:.32em;text-transform:uppercase}
+.eyebrow{display:flex;align-items:center;gap:16px;color:var(--soft);margin-bottom:30px;max-width:none}
+.eyebrow::before{content:"";width:44px;height:1px;background:var(--accent)}
+.lede{font-size:1.1rem;line-height:1.75;color:var(--soft);max-width:44ch}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;max-width:1180px;margin:0 auto;padding:30px clamp(22px,5vw,60px)}
+.mark{text-decoration:none;display:flex;align-items:center;gap:14px}
+.mark svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:.9}.mark .spot{fill:var(--accent);stroke:none}
+.mark b{font:400 1.35rem/1 var(--display);letter-spacing:.34em;text-transform:uppercase}
+.mark i{font:400 .62rem/1 var(--body);letter-spacing:.34em;text-transform:uppercase;font-style:normal;color:var(--soft);padding-left:14px;border-left:1px solid var(--line)}
+.nav nav{display:flex;gap:clamp(16px,2.6vw,38px);flex-wrap:wrap}
+.nav nav a{text-decoration:none;padding:6px 0;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .4s}
+.nav nav a:hover{background-size:100% 1px}
+a:focus-visible{outline:1px solid var(--accent);outline-offset:5px}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+.htext>*{animation:rise 1.1s cubic-bezier(.2,.7,.2,1) both}.htext>:nth-child(2){animation-delay:.12s}.htext>:nth-child(3){animation-delay:.24s}.htext>:nth-child(n+4){animation-delay:.36s}
+.arch,.planet{animation:rise 1.5s .2s cubic-bezier(.2,.7,.2,1) both}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(36px,7vw,110px);align-items:center;padding-top:clamp(40px,6vw,84px);padding-bottom:clamp(72px,10vw,140px)}
+.arch{margin:0;justify-self:end;width:min(100%,380px)}
+.frame{position:relative}
+.frame::before{content:"";position:absolute;inset:-16px 16px 16px -16px;border:1px solid var(--accent);border-radius:999px 999px 0 0;opacity:.75}
+.frame img{position:relative;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 0 0;box-shadow:0 50px 90px -50px rgba(110,72,34,.55)}
+figcaption{display:flex;justify-content:space-between;gap:12px;margin-top:20px;color:var(--soft)}figcaption span{color:var(--ink)}
+.cta{display:flex;gap:34px;align-items:center;flex-wrap:wrap;margin-top:44px;max-width:none}
+.btn{display:inline-flex;align-items:center;gap:16px;text-decoration:none;padding:19px 30px;border:1px solid var(--ink);color:var(--ink);background:linear-gradient(var(--ink),var(--ink)) 0 0/0 100% no-repeat;transition:background-size .5s cubic-bezier(.2,.7,.2,1),color .4s}
+.btn::after{content:"";width:28px;height:1px;background:currentColor}
+.btn:hover{background-size:100% 100%;color:var(--cream)}
+.link{text-decoration:none;padding:6px 0;border-bottom:1px solid var(--line);transition:border-color .3s}.link:hover{border-bottom-color:var(--ink)}
+.status{display:inline-flex;align-items:center;gap:12px;margin-top:34px;color:var(--soft)}
+.status::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.sec{padding:clamp(84px,11vw,160px) 0}
+.sec+.sec:not(.tint):not(.dark){border-top:1px solid var(--line)}
+.tint{background:linear-gradient(180deg,var(--sand),#F1E6D4)}
+.dark{background:radial-gradient(900px 520px at 85% 0,rgba(255,250,240,.55),transparent 70%),linear-gradient(180deg,#E6D4B9,var(--camel))}
+.dark .lede{color:#5F5245}
+.cols{display:grid;gap:clamp(40px,5vw,72px) clamp(28px,4.5vw,64px)}
+.c3{grid-template-columns:repeat(3,1fr)}
+.cols article{border-top:1px solid var(--line);padding-top:26px}
+.num{display:block;font:italic 300 1.5rem/1 var(--display);color:var(--accent);filter:brightness(.86);margin-bottom:22px}
+.cols h3{margin-bottom:14px}.cols p{color:var(--soft);margin:0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,7vw,110px);align-items:start}
+.big{font:300 clamp(1.55rem,2.5vw,2.15rem)/1.3 var(--display);max-width:24ch}
+.split div p{color:var(--soft)}
+.list{list-style:none;margin:0;padding:0;counter-reset:n;border-bottom:1px solid var(--line)}
+.list li{counter-increment:n;display:grid;grid-template-columns:4rem minmax(9rem,17rem) 1fr;gap:18px;align-items:baseline;padding:28px 0;border-top:1px solid var(--line)}
+.list li::before{content:counter(n,decimal-leading-zero);font:italic 300 1.3rem var(--display);color:var(--accent);filter:brightness(.86)}
+.list span{font:400 1.7rem/1.15 var(--display)}.list p{margin:0;color:var(--soft)}
+.tag{color:var(--soft);margin:0 0 30px;max-width:none}.cols+.tag{margin:56px 0 0}
+.fine{font-size:.85rem;color:var(--soft)}
+.strip{position:relative;height:clamp(300px,38vw,500px);overflow:hidden;display:grid;place-items:center;background:var(--sand)}
+.strip img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.strip::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 70% at center,rgba(250,244,234,.80),rgba(250,244,234,.1) 100%)}
+.strip p{position:relative;z-index:1;margin:0;padding:0 24px;max-width:22ch;text-align:center;color:var(--ink);font:300 clamp(1.8rem,3.8vw,3.3rem)/1.12 var(--display);text-wrap:balance}
+.vhero{overflow:hidden}
+.vgrid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,70px);align-items:center;padding-top:clamp(44px,6vw,90px);padding-bottom:clamp(72px,9vw,130px)}
+.planet{position:relative;margin:0 clamp(-150px,-10vw,-20px) 0 0}.planet img{width:100%;-webkit-mask-image:radial-gradient(circle at 50% 50%,#000 38%,transparent 70%);mask-image:radial-gradient(circle at 50% 50%,#000 38%,transparent 70%)}
+.vent{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,4vw,60px)}
+.vcard{text-decoration:none;display:block}
+.vcard img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 0 0;margin-bottom:30px;transition:transform .9s cubic-bezier(.2,.7,.2,1),box-shadow .9s}
+.vcard:hover img{transform:translateY(-8px);box-shadow:0 50px 80px -50px rgba(110,72,34,.6)}
+.vcard h3{margin-bottom:12px;font-size:2rem;font-weight:300}.vcard p{color:var(--soft)}
+.go{display:inline-flex;align-items:center;gap:14px;margin-top:8px}.go::after{content:"";width:28px;height:1px;background:currentColor;transition:width .4s}.vcard:hover .go::after{width:48px}
+footer{background:var(--cream)}
+.bands{height:22px;background:linear-gradient(#E9DCC6 0 16%,#CBD5DA 16% 28%,#F6F0E5 28% 44%,#B4673A 44% 56%,#ECDFCB 56% 70%,#C9A27A 70% 78%,#F6F0E5 78% 91%,#C5601F 91%)}
+.foot{padding-top:76px;padding-bottom:60px}
+.fam{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-bottom:60px}
+.fam a{text-decoration:none;border-top:1px solid var(--line);padding-top:22px;display:block;transition:border-color .4s}
+.fam a[aria-current],.fam a:hover{border-top-color:var(--accent)}
+.fam span{display:block;font:300 1.5rem/1.15 var(--display);margin-bottom:10px}
+.fam small{color:var(--soft)}
+footer .fine{color:var(--soft);max-width:none;margin:0}
+@media (max-width:860px){.hero,.vgrid,.split{grid-template-columns:1fr}.arch{justify-self:start;width:min(74%,320px);margin-left:16px}.c3,.vent{grid-template-columns:1fr}.vent{max-width:400px}.fam{grid-template-columns:1fr 1fr}
+.list li{grid-template-columns:2.8rem 1fr}.list p{grid-column:2}.planet{margin:0 -18% -28% 12%}.mark i{display:none}}
+</style></head>
+<body class="s-therapies" id="top">
+<header class="nav"><a class="mark" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5"/><path d="M4.5 12h31M1.8 18h36.4M2.4 25h35.2M7 31h26"/><ellipse class="spot" cx="26" cy="25" rx="3.4" ry="2.2"/></svg><b>Jupiter</b><i>Therapies</i></a><nav><a href="#approach">Approach</a><a href="#practice">The practice</a><a href="#contact">Enquiries</a></nav></header>
+<section class="hero wrap"><div class="htext"><p class="eyebrow">Private therapy practice</p><h1>Therapy that begins <em>with the body.</em></h1><p class="lede">Jupiter Therapies is a private therapy practice in development. Its work is grounded in how the nervous system responds to stress and safety, and moves at the pace of the person in the room.</p><p class="cta"><a class="btn" href="#contact">Register interest</a><a class="link" href="#approach">Our approach</a></p><p class="status">In development. Not yet taking clients.</p></div>
+<figure class="arch"><div class="frame"><img src="therapies.webp" alt="Jupiter with the sun flaring behind its upper edge, on a warm sand sky" width="750" height="1000"></div><figcaption><span>Jupiter</span>Toward the light</figcaption></figure></section><section id="approach" class="sec "><div class="wrap"><p class="eyebrow">Approach</p><h2>Calm, practical and person-led.</h2><div class="cols c3"><article><span class="num">01</span><h3>Body first</h3><p>Sessions start with what the body is doing now, not only with the story. Sensation, breath and impulse are treated as information.</p></article><article><span class="num">02</span><h3>Evidence before promises</h3><p>Methods are chosen for what the research supports, and explained plainly. No outcome is guaranteed.</p></article><article><span class="num">03</span><h3>Your pace</h3><p>Capacity is built gradually, at the edge of comfort and never past it. Nothing is rushed.</p></article></div></div></section><section class="strip"><img src="band.webp" alt="" width="1800" height="600"><p>Safety first. <em>Then everything else.</em></p></section><section id="practice" class="sec tint"><div class="wrap"><p class="eyebrow">The practice</p><h2>A quiet place to do steady work.</h2><div class="split"><p class="big">Jupiter Therapies is being built as a small, unhurried practice: few rooms, long appointments, and time between them.</p>
+<div><p>Details of services, fees and how to book will be published when the practice opens. Until then, enquiries are welcome from people who would like to be kept informed.</p>
+<p>Jupiter Therapies does not currently provide any service, and nothing on this page is advice or treatment.</p></div></div></div></section><section id="contact" class="sec dark"><div class="wrap"><p class="eyebrow">Enquiries</p><h2>Register your interest.</h2><p class="lede">Ask to be kept informed as the practice develops.</p><p class="cta"><a class="btn" href="https://kayephillips.com.au">Get in touch</a></p></div></section>
+<footer><div class="bands" aria-hidden="true"></div>
+<div class="wrap foot"><p class="eyebrow">The Jupiter family</p><div class="fam"><a href="https://thejupiter.group/"><span>Jupiter Mind Ventures</span><small>The house</small></a><a href="https://jupitercode.com.au/"><span>Jupiter Code</span><small>Nervous system course</small></a><a href="https://jupitertherapies.com.au/" aria-current="page"><span>Jupiter Therapies</span><small>Therapy practice</small></a><a href="https://jupiterclinic.com.au/"><span>Jupiter Mind Clinic</span><small>Psychedelic-assisted therapy</small></a></div>
+<p class="fine">Jupiter Therapies is part of Jupiter Mind Ventures, Melbourne, Australia.</p></div></footer>
+</body></html>
